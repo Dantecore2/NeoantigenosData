@@ -1,0 +1,701 @@
+#Sample Identifier	Patient Identifier	Cancer Type Detailed	Sample Type	Metastatic Site	Simplified Metastatic Site	DMT Primary Site, Classified	DMT Primary Site	Ulceration	Driver Class	TMB (nonsynonymous)
+#A unique sample identifier.	Identifier to uniquely specify a patient.	Cancer Type Detailed	The type of sample (i.e., normal, primary, met, recurrence).	The anatomic location to which the cancer has spread.	Simplified Metastatic Site	DMT Primary Site, Classified	DMT Primary Site	Ulceration: Yes/No/Unknown? NA if ocular, primary CNS, or unknown primary	Driver Class	TMB (nonsynonymous)
+#STRING	STRING	STRING	STRING	STRING	STRING	STRING	STRING	STRING	STRING	NUMBER
+#1	1	1	9	1	1	1	1	1	1	1
+SAMPLE_ID	PATIENT_ID	CANCER_TYPE_DETAILED	SAMPLE_TYPE	METASTATIC_SITE	SIMPLIFIED_METASTATIC_SITE	DMT_PRIMARY_SITE_CLASSIFIED	DMT_PRIMARY_SITE	ULCERATION	DRIVER_CLASS	TMB_NONSYNONYMOUS
+P-0000686-T01-IM3	P-0000686	Cutaneous Melanoma	Metastasis	Liver	Liver	Head	Skin, face	No	NF1	179.683158697
+P-0001361-T01-IM3	P-0001361	Cutaneous Melanoma	Metastasis	Parotid Gland	LR / In-Transit / Regional LN	Head	Skin, face	No	Unknown_Driver	34.3838143185
+P-0001485-T01-IM3	P-0001485	Cutaneous Melanoma	Metastasis	Brain	Brain	Head	Skin, external ear	No	NF1	75.4225604406
+P-0001756-T01-IM3	P-0001756	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, scalp	Yes	NF1	44.3662120239
+P-0001841-T01-IM3	P-0001841	Cutaneous Melanoma	Metastasis	Lymph Node, Non-Regional	Soft Tissue / Distant LN	Head	Skin, scalp	Yes	BRAF_CLASS_1_Other	7.76408710418
+P-0002157-T01-IM3	P-0002157	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, face	Unknown	Other_Driver	23.2922613126
+P-0003062-T01-IM5	P-0003062	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Head	Skin, neck	No	NRAS_Q61	19.5743939523
+P-0003199-T01-IM5	P-0003199	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, scalp	No	Other_Driver	1.95743939523
+P-0003871-T01-IM5	P-0003871	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, neck	Unknown	NF1	89.0634924829
+P-0005039-T01-IM5	P-0005039	Cutaneous Melanoma	Metastasis	Liver	Liver	Head	Skin, face	No	NRAS_Q61	28.3828712308
+P-0005159-T01-IM5	P-0005159	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, scalp	No	NF1	101.786848552
+P-0005228-T01-IM5	P-0005228	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Head	Skin, face	Yes	NF1	91.9996515758
+P-0005366-T01-IM5	P-0005366	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, face	Yes	NF1	147.78667434
+P-0005421-T01-IM5	P-0005421	Cutaneous Melanoma	Local Recurrence	Not Applicable	LR / In-Transit / Regional LN	Head	Skin, scalp	No	BRAF_CLASS_1_Other	14.6807954642
+P-0005583-T01-IM5	P-0005583	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Head	Skin, scalp	No	BRAF_CLASS_1_V600E	5.87231818569
+P-0005673-T01-IM5	P-0005673	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Head	Skin, neck	Yes	BRAF_CLASS_1_V600E	10.7659166738
+P-0006155-T02-IM5	P-0006155	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, scalp	No	Unknown_Driver	72.4252576235
+P-0006177-T01-IM5	P-0006177	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, eyelid	No	NF1	42.0849469974
+P-0006267-T01-IM5	P-0006267	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, face	Unknown	NF1	28.3828712308
+P-0006407-T01-IM5	P-0006407	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, scalp	No	NF1	40.1275076022
+P-0006476-T01-IM5	P-0006476	Cutaneous Melanoma	Metastasis	Small Bowel	Other Visceral	Head	Skin, face	Unknown	BRAF_CLASS_1_V600E	11.7446363714
+P-0006952-T01-IM5	P-0006952	Cutaneous Melanoma	Local Recurrence	Not Applicable	LR / In-Transit / Regional LN	Head	Skin, lip	Unknown	Other_Driver	17.6169545571
+P-0007876-T01-IM5	P-0007876	Cutaneous Melanoma	Local Recurrence	Not Applicable	LR / In-Transit / Regional LN	Head	Skin, scalp	No	NRAS_Q61	36.2126288117
+P-0008434-T01-IM5	P-0008434	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, face	No	NF1	51.8721439736
+P-0008445-T01-IM5	P-0008445	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Head	Skin, scalp	No	BRAF_CLASS_1_Other	5.87231818569
+P-0008492-T02-IM5	P-0008492	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Head	Skin, scalp	No	BRAF_CLASS_1_V600E	2.93615909284
+P-0008557-T02-IM5	P-0008557	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, face	Yes	NF1	50.893424276
+P-0008733-T01-IM5	P-0008733	Cutaneous Melanoma	Metastasis	Lymph node, regional	LR / In-Transit / Regional LN	Head	Skin, scalp	Yes	NRAS_Q61	7.82975758092
+P-0008942-T01-IM5	P-0008942	Cutaneous Melanoma	Metastasis	Liver	Liver	Head	Skin, face	No	NF1	33.2764697189
+P-0008974-T01-IM5	P-0008974	Cutaneous Melanoma	Metastasis	Bone	Bone	Head	Skin, face	No	NF1	34.2551894165
+P-0009189-T01-IM5	P-0009189	Cutaneous Melanoma	Local Recurrence	Not Applicable	LR / In-Transit / Regional LN	Head	Skin, scalp	No	Other_Driver	66.5529394378
+P-0009345-T01-IM5	P-0009345	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, scalp	No	BRAF_CLASS_1_Other	1.95743939523
+P-0009349-T01-IM5	P-0009349	Cutaneous Melanoma	Metastasis	Abdomen	Soft Tissue / Distant LN	Head	Skin, neck	Yes	NF1	34.2551894165
+P-0009736-T01-IM5	P-0009736	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Head	Skin, neck	Unknown	BRAF_CLASS_1_V600E	13.7020757666
+P-0009747-T01-IM5	P-0009747	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, scalp	No	NF1	24.4679924404
+P-0009752-T01-IM5	P-0009752	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Head	Skin, face	No	NF1	238.807606218
+P-0010005-T01-IM5	P-0010005	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, external ear	No	Unknown_Driver	4.89359848807
+P-0010805-T01-IM5	P-0010805	Cutaneous Melanoma	Metastasis	Lymph Node, Non-Regional	Soft Tissue / Distant LN	Head	Skin, face	Yes	NRAS_Q61	18.5956742547
+P-0011047-T01-IM5	P-0011047	Cutaneous Melanoma	Metastasis	Parotid	LR / In-Transit / Regional LN	Head	Skin, face	Yes	KIT_PDGFRA	35.2339091141
+P-0011269-T01-IM5	P-0011269	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, scalp	No	BRAF_CLASS_1_Other	28.3828712308
+P-0012194-T01-IM5	P-0012194	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, scalp	No	Other_Driver	33.2764697189
+P-0012361-T01-IM5	P-0012361	Cutaneous Melanoma	Metastasis	Brain	Brain	Head	Skin, face	Unknown	BRAF_CLASS_1_V600E	45.9998257879
+P-0012856-T01-IM5	P-0012856	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, scalp	Yes	NF1	38.170068207
+P-0012860-T01-IM5	P-0012860	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, scalp	No	NF1	93.957090971
+P-0012865-T01-IM5	P-0012865	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Head	Skin, eyelid	No	NF1	46.9785454855
+P-0012869-T01-IM5	P-0012869	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Head	Skin, neck	Yes	BRAF_CLASS_1_V600E	4.89359848807
+P-0012999-T01-IM5	P-0012999	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Head	Skin, face	Unknown	NF1	20.5531136499
+P-0013111-T01-IM5	P-0013111	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Head	Skin, external ear	No	NRAS_Q61	19.5743939523
+P-0013232-T01-IM5	P-0013232	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Head	Skin, neck	Unknown	NF1	46.9785454855
+P-0013274-T01-IM5	P-0013274	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Head	Skin, face	Yes	NRAS_Q61	6.8510378833
+P-0013356-T01-IM5	P-0013356	Cutaneous Melanoma	Metastasis	Lymph Node, Non-Regional	Soft Tissue / Distant LN	Head	Skin, scalp	No	NF1	29.3615909284
+P-0013383-T01-IM5	P-0013383	Cutaneous Melanoma	Metastasis	Brain	Brain	Head	Skin, scalp	Unknown	NF1	46.9785454855
+P-0013659-T01-IM5	P-0013659	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, scalp	Yes	NF1	9.78719697615
+P-0013910-T01-IM5	P-0013910	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Head	Skin, external ear	No	NRAS_Q61	21.5318333475
+P-0014946-T01-IM6	P-0014946	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, face	Yes	KIT_PDGFRA	86.4698094984
+P-0014966-T01-IM6	P-0014966	Cutaneous Melanoma	Metastasis	Pleura	Lung	Head	Skin, neck	No	BRAF_CLASS_1_V600E	5.1881885699
+P-0015257-T01-IM6	P-0015257	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, scalp	No	NF1	58.7994704589
+P-0015373-T01-IM6	P-0015373	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, face	No	BRAF_CLASS_1_V600E	29.3997352294
+P-0015407-T01-IM6	P-0015407	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, scalp	No	BRAF_CLASS_2_3	33.7232257044
+P-0015512-T01-IM6	P-0015512	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, neck	Yes	NF1	96.8461866382
+P-0015521-T01-IM6	P-0015521	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, eyelid	Yes	NRAS_Q61	19.0233580896
+P-0015697-T01-IM6	P-0015697	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, external ear	No	NRAS_Q61	18.1586599947
+P-0015830-T01-IM6	P-0015830	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, scalp	No	Other_Driver	50.1524895091
+P-0015881-T03-IM6	P-0015881	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, scalp	Yes	NF1	20.7527542796
+P-0016506-T01-IM6	P-0016506	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Head	Skin, external ear	No	NRAS_Q61	3.45879237993
+P-0016799-T01-IM6	P-0016799	Cutaneous Melanoma	Metastasis	Brain	Brain	Head	Skin, face	Yes	BRAF_CLASS_1_V600E	4.32349047492
+P-0016928-T01-IM6	P-0016928	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, face	No	BRAF_CLASS_1_Other	55.340678079
+P-0016935-T01-IM6	P-0016935	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, face	No	Other_Driver	76.0934323586
+P-0017506-T01-IM6	P-0017506	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, neck	Unknown	NF1	73.4993380736
+P-0017683-T01-IM6	P-0017683	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, eyelid	Yes	BRAF_CLASS_2_3	45.8289990341
+P-0017830-T01-IM6	P-0017830	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Head	Skin, scalp	Yes	NF1	69.1758475987
+P-0018187-T01-IM6	P-0018187	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, scalp	No	BRAF_CLASS_2_3	9.51167904482
+P-0018561-T01-IM6	P-0018561	Cutaneous Melanoma	Metastasis	Liver	Liver	Head	Skin, face	No	NF1	73.4993380736
+P-0018600-T01-IM6	P-0018600	Cutaneous Melanoma	Metastasis	Bone	Bone	Head	Skin, face	No	NF1	70.9052437887
+P-0018656-T01-IM6	P-0018656	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, neck	No	NF1	54.475979984
+P-0018854-T01-IM6	P-0018854	Cutaneous Melanoma	Metastasis	Liver	Liver	Head	Skin, neck	Unknown	BRAF_CLASS_1_V600E	10.3763771398
+P-0019263-T01-IM6	P-0019263	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Head	Skin, scalp	Yes	KIT_PDGFRA	173.804317092
+P-0019490-T01-IM6	P-0019490	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Head	Skin, scalp	No	NF1	37.1820180843
+P-0019861-T01-IM6	P-0019861	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, scalp	Yes	BRAF_CLASS_1_V600E	6.91758475987
+P-0019889-T02-IM6	P-0019889	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Head	Skin, scalp	No	Other_Driver	16.4292638047
+P-0019909-T02-IM6	P-0019909	Cutaneous Melanoma	Metastasis	Bone	Other Visceral	Head	Skin, scalp	No	NRAS_Q61	10.3763771398
+P-0019939-T01-IM6	P-0019939	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, scalp	No	NF1	68.3111495037
+P-0020638-T01-IM6	P-0020638	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, face	Yes	BRAF_CLASS_1_Other	25.9409428495
+P-0020817-T01-IM6	P-0020817	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, face	No	NF1	94.2520923532
+P-0021075-T01-IM6	P-0021075	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, face	Yes	BRAF_CLASS_1_Other	33.7232257044
+P-0021331-T01-IM6	P-0021331	Cutaneous Melanoma	Metastasis	Liver	Liver	Head	Skin, neck	Unknown	BRAF_CLASS_1_V600E	15.5645657097
+P-0021441-T01-IM6	P-0021441	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Head	Skin, scalp	No	BRAF_CLASS_1_V600E	2.59409428495
+P-0021708-T01-IM6	P-0021708	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Head	Skin, face	No	NF1	75.2287342636
+P-0021774-T02-IM6	P-0021774	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, neck	No	NF1	74.3640361686
+P-0021783-T01-IM6	P-0021783	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, scalp	No	BRAF_CLASS_1_Other	31.9938295144
+P-0021846-T01-IM6	P-0021846	Cutaneous Melanoma	Metastasis	Colon	Other Visceral	Head	Skin, external ear	Yes	NF1	30.2644333244
+P-0021847-T01-IM6	P-0021847	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, scalp	No	NF1	41.5055085592
+P-0021948-T01-IM6	P-0021948	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, face	No	NF1	31.1291314194
+P-0021968-T01-IM6	P-0021968	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, scalp	Yes	KIT_PDGFRA	34.5879237993
+P-0022019-T01-IM6	P-0022019	Cutaneous Melanoma	Metastasis	Liver	Liver	Head	Skin, scalp	No	NF1	128.840016153
+P-0022096-T01-IM6	P-0022096	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, face	No	NF1	143.539883767
+P-0022123-T01-IM6	P-0022123	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, external ear	Unknown	NF1	18.1586599947
+P-0022168-T01-IM6	P-0022168	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, scalp	No	BRAF_CLASS_1_Other	4.32349047492
+P-0022232-T01-IM6	P-0022232	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, scalp	Unknown	BRAF_CLASS_1_Other	12.9704714248
+P-0022308-T01-IM6	P-0022308	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, scalp	Yes	BRAF_CLASS_1_V600E	6.91758475987
+P-0022542-T02-IM6	P-0022542	Cutaneous Melanoma	Local Recurrence	Not Applicable	LR / In-Transit / Regional LN	Head	Skin, face	No	BRAF_CLASS_1_Other	19.0233580896
+P-0022743-T01-IM6	P-0022743	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Head	Skin, neck	No	NF1	5.1881885699
+P-0022795-T01-IM6	P-0022795	Cutaneous Melanoma	Primary	Skin	NA	Head	Skin, scalp	No	RAS_OTHER	18.1586599947
+P-0023139-T01-IM6	P-0023139	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Head	Skin, scalp	No	BRAF_CLASS_1_Other	7.78228285485
+P-0023765-T01-IM6	P-0023765	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, external ear	No	NF1	127.110619963
+P-0023777-T01-IM6	P-0023777	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, scalp	Yes	NF1	46.6936971291
+P-0023848-T01-IM6	P-0023848	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, face	No	BRAF_CLASS_2_3	35.4526218943
+P-0024072-T01-IM6	P-0024072	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, scalp	Yes	NF1	46.6936971291
+P-0024262-T01-IM6	P-0024262	Cutaneous Melanoma	Metastasis	Liver	Liver	Head	Skin, scalp	Unknown	NF1	143.539883767
+P-0024395-T01-IM6	P-0024395	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, eyelid	No	Other_Driver	107.222563778
+P-0024830-T01-IM6	P-0024830	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, scalp	Yes	BRAF_CLASS_1_Other	4.32349047492
+P-0024995-T01-IM6	P-0024995	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Head	Skin, external ear	No	BRAF_CLASS_2_3	12.9704714248
+P-0025831-T01-IM6	P-0025831	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, neck	No	NRAS_Q61	12.1057733298
+P-0025945-T01-IM6	P-0025945	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Head	Skin, face	Yes	NF1	146.133978052
+P-0025973-T01-IM6	P-0025973	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, neck	No	NF1	146.998676147
+P-0026361-T01-IM6	P-0026361	Cutaneous Melanoma	Metastasis	Not Applicable	Soft Tissue / Distant LN	Head	Skin, face	No	BRAF_CLASS_1_V600E	2.59409428495
+P-0027270-T01-IM6	P-0027270	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, external ear	No	BRAF_CLASS_2_3	16.4292638047
+P-0027752-T01-IM6	P-0027752	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, scalp	Yes	NF1	46.6936971291
+P-0028205-T01-IM6	P-0028205	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, external ear	Yes	NRAS_Q61	30.2644333244
+P-0028477-T01-IM6	P-0028477	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, face	Yes	NF1	66.5817533137
+P-0028629-T01-IM6	P-0028629	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, external ear	No	NF1	57.0700742689
+P-0028910-T01-IM6	P-0028910	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, scalp	No	NRAS_Q61	29.3997352294
+P-0029475-T01-IM6	P-0029475	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, face	No	BRAF_CLASS_1_Other	16.4292638047
+P-0029504-T01-IM6	P-0029504	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Head	Skin, scalp	No	NF1	154.780959002
+P-0029614-T01-IM6	P-0029614	Cutaneous Melanoma	Metastasis	Brain	Brain	Head	Skin, neck	No	BRAF_CLASS_2_3	11.2410752348
+P-0030135-T01-IM6	P-0030135	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, neck	No	BRAF_CLASS_1_V600E	8.64698094984
+P-0030290-T01-IM6	P-0030290	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, face	Unknown	NF1	102.034375208
+P-0030546-T01-IM6	P-0030546	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, face	No	NF1	23.3468485646
+P-0030816-T01-IM6	P-0030816	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, scalp	No	BRAF_CLASS_1_V600E	6.91758475987
+P-0030939-T01-IM6	P-0030939	Cutaneous Melanoma	Local Recurrence	In-transit	LR / In-Transit / Regional LN	Head	Skin, external ear	No	NRAS_Q61	14.6998676147
+P-0031286-T01-IM6	P-0031286	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, neck	No	Other_Driver	31.1291314194
+P-0031640-T01-IM6	P-0031640	Cutaneous Melanoma	Metastasis	Liver	Liver	Head	Skin, face	Yes	NRAS_Q61	40.6408104642
+P-0032079-T01-IM6	P-0032079	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, neck	No	BRAF_CLASS_1_V600E	17.2939618997
+P-0032404-T01-IM6	P-0032404	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, face	No	Unknown_Driver	39.7761123692
+P-0032570-T01-IM6	P-0032570	Cutaneous Melanoma	Metastasis	Lymph Node, Non-Regional	Soft Tissue / Distant LN	Head	Skin, neck	No	BRAF_CLASS_1_Other	45.8289990341
+P-0032591-T01-IM6	P-0032591	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, face	No	Unknown_Driver	1.72939618997
+P-0032650-T01-IM6	P-0032650	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, face	No	BRAF_CLASS_2_3	50.1524895091
+P-0032691-T01-IM6	P-0032691	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, scalp	No	BRAF_CLASS_1_V600E	189.368882801
+P-0032739-T01-IM6	P-0032739	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, face	No	BRAF_CLASS_1_V600E	9.51167904482
+P-0032746-T01-IM6	P-0032746	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, external ear	No	BRAF_CLASS_1_Other	16.4292638047
+P-0032780-T01-IM6	P-0032780	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, scalp	No	Other_Driver	5.1881885699
+P-0033363-T01-IM6	P-0033363	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Head	Skin, face	No	BRAF_CLASS_1_V600E	3.45879237993
+P-0033378-T01-IM6	P-0033378	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, scalp	No	KIT_PDGFRA	85.6051114034
+P-0033782-T01-IM6	P-0033782	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, face	Yes	BRAF_CLASS_2_3	26.8056409445
+P-0033935-T01-IM6	P-0033935	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, scalp	Yes	NF1	47.5583952241
+P-0035134-T01-IM6	P-0035134	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Head	Skin, scalp	Yes	NRAS_Q61	12.9704714248
+P-0035224-T01-IM6	P-0035224	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, face	Yes	KIT_PDGFRA	89.9286018783
+P-0035523-T01-IM6	P-0035523	Cutaneous Melanoma	Metastasis	Stomach	Other Visceral	Head	Skin, face	No	NRAS_Q61	11.2410752348
+P-0035784-T01-IM6	P-0035784	Cutaneous Melanoma	Metastasis	Small bowel	Other Visceral	Head	Skin, scalp	Yes	NF1	54.475979984
+P-0035910-T01-IM6	P-0035910	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, neck	Yes	KIT_PDGFRA	95.9814885432
+P-0036095-T01-IM6	P-0036095	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, neck	Unknown	NF1	40.6408104642
+P-0036578-T01-IM6	P-0036578	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, neck	No	BRAF_CLASS_1_V600E	2.59409428495
+P-0036733-T01-IM6	P-0036733	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, face	No	NF1	66.5817533137
+P-0036794-T01-IM6	P-0036794	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, neck	No	BRAF_CLASS_1_V600E	10.3763771398
+P-0036809-T01-IM6	P-0036809	Cutaneous Melanoma	Metastasis	Lung	Lung	Head	Skin, scalp	Unknown	NF1	130.569412343
+P-0037110-T01-IM6	P-0037110	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Head	Skin, neck	Yes	NF1	89.0639037833
+P-0037408-T01-IM6	P-0037408	Cutaneous Melanoma	Metastasis	Liver	Liver	Head	Skin, face	No	NF1	51.881885699
+P-0037685-T01-IM6	P-0037685	Cutaneous Melanoma	Local Recurrence	Not Applicable	LR / In-Transit / Regional LN	Head	Skin, eyelid	No	Other_Driver	25.9409428495
+P-0038279-T01-IM6	P-0038279	Cutaneous Melanoma	Metastasis	Lymph Node, Non-Regional	Soft Tissue / Distant LN	Head	Skin, neck	No	NF1	37.1820180843
+P-0038372-T01-IM6	P-0038372	Cutaneous Melanoma	Metastasis	Spine	Bone	Head	Skin, scalp	Yes	NF1	30.2644333244
+P-0039091-T01-IM6	P-0039091	Cutaneous Melanoma	Primary	Not Applicable	NA	Head	Skin, face	No	Other_Driver	102.899073303
+P-0039179-T01-IM6	P-0039179	Cutaneous Melanoma	Metastasis	Liver	Liver	Head	Skin, face	No	NF1	122.787129488
+P-0000646-T02-IM3	P-0000646	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Unknown	BRAF_CLASS_2_3	41.0387461221
+P-0000893-T01-IM3	P-0000893	Cutaneous Melanoma	Metastasis	Lymph Node, Non-Regional	Soft Tissue / Distant LN	Trunk	Skin, Site Unspecified	Yes	Other_Driver	6.65493180359
+P-0000898-T01-IM3	P-0000898	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	BRAF_CLASS_1_V600E	5.54577650299
+P-0000922-T01-IM3	P-0000922	Cutaneous Melanoma	Metastasis	Adrenal Gland	Other Visceral	Trunk	Skin, trunk	Unknown	BRAF_CLASS_1_V600E	4.43662120239
+P-0000958-T01-IM3	P-0000958	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	2.2183106012
+P-0001603-T01-IM3	P-0001603	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	NRAS_Q61	22.183106012
+P-0001646-T01-IM3	P-0001646	Cutaneous Melanoma	Metastasis	Stomach	Other Visceral	Trunk	Skin, trunk	Yes	BRAF_CLASS_1_V600E	1.1091553006
+P-0001710-T01-IM3	P-0001710	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Unknown	BRAF_CLASS_1_V600E	16.637329509
+P-0001901-T01-IM3	P-0001901	Cutaneous Melanoma	Metastasis	Lung	Lung	Trunk	Skin, trunk	No	NRAS_Q61	16.637329509
+P-0002182-T01-IM3	P-0002182	Cutaneous Melanoma	Metastasis	Lymph Node, Non-Regional	Soft Tissue / Distant LN	Trunk	Skin, trunk	Yes	Unknown_Driver	0.0
+P-0002765-T01-IM3	P-0002765	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	5.54577650299
+P-0002832-T01-IM3	P-0002832	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	BRAF_CLASS_2_3	2.2183106012
+P-0003069-T01-IM5	P-0003069	Cutaneous Melanoma	Metastasis	Lung	Lung	Trunk	Skin, trunk	Yes	RAS_OTHER	34.2551894165
+P-0003225-T01-IM5	P-0003225	Cutaneous Melanoma	Metastasis	Bone	Bone	Trunk	Skin, trunk	No	NRAS_Q61	7.82975758092
+P-0003609-T01-IM5	P-0003609	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	4.89359848807
+P-0003621-T01-IM5	P-0003621	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	BRAF_CLASS_1_Other	2.93615909284
+P-0003700-T01-IM5	P-0003700	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	Other_Driver	2.93615909284
+P-0003742-T01-IM5	P-0003742	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	4.89359848807
+P-0004132-T01-IM5	P-0004132	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	BRAF_CLASS_1_Other	4.89359848807
+P-0004203-T01-IM5	P-0004203	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	BRAF_CLASS_2_3	8.80847727853
+P-0004214-T01-IM5	P-0004214	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	NRAS_Q61	34.2551894165
+P-0004253-T01-IM5	P-0004253	Cutaneous Melanoma	Metastasis	Lung	Lung	Trunk	Skin, trunk	No	NRAS_Q61	8.80847727853
+P-0004348-T01-IM5	P-0004348	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	BRAF_CLASS_2_3	22.5105530451
+P-0004554-T01-IM5	P-0004554	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	Yes	Other_Driver	1.95743939523
+P-0004661-T01-IM5	P-0004661	Cutaneous Melanoma	Metastasis	Lung	Lung	Trunk	Skin, trunk	Yes	BRAF_CLASS_1_V600E	6.8510378833
+P-0004933-T01-IM5	P-0004933	Cutaneous Melanoma	Metastasis	Spine	Bone	Trunk	Skin, trunk	Yes	BRAF_CLASS_2_3	14.6807954642
+P-0004952-T01-IM5	P-0004952	Cutaneous Melanoma	Metastasis	Lung	Lung	Trunk	Skin, trunk	No	NF1	36.2126288117
+P-0005053-T01-IM5	P-0005053	Cutaneous Melanoma	Metastasis	Lung	Lung	Trunk	Skin, trunk	Unknown	Other_Driver	11.7446363714
+P-0005260-T01-IM5	P-0005260	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	11.7446363714
+P-0005370-T01-IM5	P-0005370	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	12.723356069
+P-0005461-T02-IM5	P-0005461	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	BRAF_CLASS_2_3	3.91487879046
+P-0005604-T01-IM5	P-0005604	Cutaneous Melanoma	Metastasis	Lung	Lung	Trunk	Skin, trunk	No	Unknown_Driver	4.89359848807
+P-0005769-T01-IM5	P-0005769	Cutaneous Melanoma	Metastasis	Small Bowel	Other Visceral	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	3.91487879046
+P-0005928-T01-IM5	P-0005928	Cutaneous Melanoma	Metastasis	Lung	Lung	Trunk	Skin, trunk	Yes	RAS_OTHER	17.6169545571
+P-0005971-T01-IM5	P-0005971	Cutaneous Melanoma	Metastasis	Bone	Bone	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	2.93615909284
+P-0006339-T01-IM5	P-0006339	Cutaneous Melanoma	Metastasis	Liver	Liver	Trunk	Skin, trunk	Yes	Unknown_Driver	65.5742197402
+P-0006845-T01-IM5	P-0006845	Cutaneous Melanoma	Metastasis	Liver	Liver	Trunk	Skin, trunk	No	RAS_OTHER	5.87231818569
+P-0007281-T01-IM5	P-0007281	Cutaneous Melanoma	Metastasis	Lung	Lung	Trunk	Skin, trunk	Unknown	BRAF_CLASS_1_Other	11.7446363714
+P-0007492-T01-IM5	P-0007492	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	4.89359848807
+P-0007517-T01-IM5	P-0007517	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	NRAS_Q61	6.8510378833
+P-0007544-T01-IM5	P-0007544	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	NF1	55.787022764
+P-0007918-T01-IM5	P-0007918	Cutaneous Melanoma	Metastasis	Lung	Lung	Trunk	Skin, trunk	No	NF1	55.787022764
+P-0008106-T03-IM6	P-0008106	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	NRAS_Q61	8.64698094984
+P-0008228-T01-IM5	P-0008228	Cutaneous Melanoma	Local Recurrence	Not Applicable	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	Other_Driver	43.063666695
+P-0008246-T02-IM5	P-0008246	Cutaneous Melanoma	Metastasis	Colon	Other Visceral	Trunk	Skin, trunk	Unknown	NF1	76.340136414
+P-0008789-T01-IM5	P-0008789	Cutaneous Melanoma	Metastasis	Lymph node, regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	BRAF_CLASS_2_3	0.978719697615
+P-0008857-T01-IM5	P-0008857	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	NF1	49.9147045784
+P-0008999-T01-IM5	P-0008999	Cutaneous Melanoma	Metastasis	Spine	Bone	Trunk	Skin, trunk	No	NRAS_Q61	10.7659166738
+P-0009148-T01-IM5	P-0009148	Cutaneous Melanoma	Metastasis	Brain	Brain	Trunk	Skin, trunk	Unknown	BRAF_CLASS_1_V600E	14.6807954642
+P-0009177-T01-IM5	P-0009177	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Trunk	Skin, trunk	Unknown	NRAS_Q61	5.87231818569
+P-0009292-T01-IM5	P-0009292	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	7.82975758092
+P-0009527-T01-IM5	P-0009527	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Trunk	Skin, trunk	Yes	BRAF_CLASS_1_V600E	12.723356069
+P-0009538-T01-IM5	P-0009538	Cutaneous Melanoma	Metastasis	Liver	Liver	Trunk	Skin, trunk	Unknown	BRAF_CLASS_1_V600E	7.82975758092
+P-0009855-T01-IM5	P-0009855	Cutaneous Melanoma	Metastasis	Duodenum	Other Visceral	Trunk	Skin, trunk	Yes	NRAS_Q61	2.93615909284
+P-0010008-T01-IM5	P-0010008	Cutaneous Melanoma	Metastasis	Liver	Liver	Trunk	Skin, trunk	No	NRAS_Q61	4.89359848807
+P-0010140-T02-IM5	P-0010140	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	BRAF_CLASS_1_V600E	1.95743939523
+P-0010232-T01-IM5	P-0010232	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Trunk	Skin, trunk	No	NRAS_Q61	13.7020757666
+P-0010975-T01-IM5	P-0010975	Cutaneous Melanoma	Metastasis	Lung	Lung	Trunk	Skin, trunk	Yes	NRAS_Q61	4.89359848807
+P-0011467-T01-IM5	P-0011467	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	NF1	66.5529394378
+P-0012080-T01-IM5	P-0012080	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Trunk	Skin, trunk	Yes	NRAS_Q61	24.4679924404
+P-0012408-T01-IM5	P-0012408	Cutaneous Melanoma	Metastasis	Brain	Brain	Trunk	Skin, trunk	Unknown	BRAF_CLASS_2_3	14.6807954642
+P-0012420-T01-IM5	P-0012420	Cutaneous Melanoma	Metastasis	Brain	Brain	Trunk	Skin, trunk	No	BRAF_CLASS_1_Other	10.7659166738
+P-0012446-T01-IM5	P-0012446	Cutaneous Melanoma	Metastasis	Lung	Lung	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	25.446712138
+P-0012968-T01-IM5	P-0012968	Cutaneous Melanoma	Metastasis	Lymph Node, Non-Regional	Soft Tissue / Distant LN	Trunk	Skin, trunk	No	BRAF_CLASS_2_3	9.78719697615
+P-0013030-T02-IM6	P-0013030	Cutaneous Melanoma	Metastasis	Brain	Brain	Trunk	Skin, trunk	Yes	NF1	38.9114142743
+P-0013180-T01-IM5	P-0013180	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	NRAS_Q61	12.723356069
+P-0013596-T01-IM5	P-0013596	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	Yes	BRAF_CLASS_1_Other	10.7659166738
+P-0013765-T01-IM5	P-0013765	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	Yes	BRAF_CLASS_1_V600E	6.8510378833
+P-0014148-T01-IM5	P-0014148	Cutaneous Melanoma	Metastasis	Lymph node, Non-Regional	Soft Tissue / Distant LN	Trunk	Skin, trunk	Unknown	BRAF_CLASS_1_V600E	45.9998257879
+P-0014206-T01-IM6	P-0014206	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Trunk	Skin, trunk	No	NRAS_Q61	22.4821504696
+P-0014556-T01-IM6	P-0014556	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	NRAS_Q61	16.4292638047
+P-0014682-T01-IM6	P-0014682	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	NRAS_Q61	0.864698094984
+P-0015122-T01-IM6	P-0015122	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	No	BRAF_CLASS_2_3	9.51167904482
+P-0015142-T01-IM6	P-0015142	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	No	BRAF_CLASS_2_3	6.91758475987
+P-0015281-T01-IM6	P-0015281	Cutaneous Melanoma	Metastasis	Liver	Liver	Trunk	Skin, trunk	No	NF1	25.0762447545
+P-0015498-T01-IM6	P-0015498	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Trunk	Skin, trunk	Unknown	NRAS_Q61	15.5645657097
+P-0015679-T01-IM6	P-0015679	Cutaneous Melanoma	Metastasis	Liver	Liver	Trunk	Skin, trunk	Yes	BRAF_CLASS_1_Other	5.1881885699
+P-0015882-T01-IM6	P-0015882	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Unknown	NF1	25.0762447545
+P-0015959-T01-IM6	P-0015959	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Unknown	NRAS_Q61	21.6174523746
+P-0016018-T01-IM6	P-0016018	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Trunk	Skin, trunk	Yes	Unknown_Driver	12.9704714248
+P-0016328-T01-IM6	P-0016328	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Unknown	NRAS_Q61	12.1057733298
+P-0016530-T01-IM6	P-0016530	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	Yes	Other_Driver	6.91758475987
+P-0016533-T01-IM6	P-0016533	Cutaneous Melanoma	Metastasis	Pleura	Lung	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	6.05288666489
+P-0017054-T01-IM6	P-0017054	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	1.72939618997
+P-0017176-T01-IM6	P-0017176	Cutaneous Melanoma	Metastasis	Lung	Lung	Trunk	Skin, trunk	Yes	Other_Driver	13.8351695197
+P-0017215-T01-IM5	P-0017215	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Trunk	Skin, trunk	No	NF1	20.5531136499
+P-0017272-T01-IM6	P-0017272	Cutaneous Melanoma	Metastasis	Lung	Lung	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	8.64698094984
+P-0017461-T01-IM6	P-0017461	Cutaneous Melanoma	Metastasis	Lung	Lung	Trunk	Skin, trunk	Unknown	BRAF_CLASS_1_V600E	6.91758475987
+P-0017539-T01-IM5	P-0017539	Cutaneous Melanoma	Metastasis	Brain	Brain	Trunk	Skin, trunk	Unknown	BRAF_CLASS_1_V600E	5.87231818569
+P-0017636-T01-IM5	P-0017636	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	BRAF_CLASS_1_V600E	1.95743939523
+P-0017744-T01-IM6	P-0017744	Cutaneous Melanoma	Metastasis	Chest Wall	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	NRAS_Q61	12.9704714248
+P-0017797-T01-IM6	P-0017797	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	Yes	NRAS_Q61	35.4526218943
+P-0017943-T01-IM6	P-0017943	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Trunk	Skin, trunk	Yes	NRAS_Q61	8.64698094984
+P-0017966-T01-IM6	P-0017966	Cutaneous Melanoma	Metastasis	Lymph node, Non-Regional	Soft Tissue / Distant LN	Trunk	Skin, trunk	Yes	BRAF_CLASS_1_Other	16.4292638047
+P-0018059-T01-IM6	P-0018059	Cutaneous Melanoma	Metastasis	Stomach	Other Visceral	Trunk	Skin, trunk	No	NRAS_Q61	30.2644333244
+P-0018102-T01-IM6	P-0018102	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	1.72939618997
+P-0018132-T01-IM6	P-0018132	Cutaneous Melanoma	Metastasis	Liver	Liver	Trunk	Skin, trunk	No	NRAS_Q61	7.78228285485
+P-0018233-T01-IM6	P-0018233	Cutaneous Melanoma	Metastasis	Lung	Lung	Trunk	Skin, trunk	Yes	NRAS_Q61	9.51167904482
+P-0018759-T01-IM6	P-0018759	Cutaneous Melanoma	Metastasis	Lung	Lung	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	9.51167904482
+P-0018783-T01-IM6	P-0018783	Cutaneous Melanoma	Metastasis	Lung	Lung	Trunk	Skin, trunk	No	NF1	35.4526218943
+P-0018819-T01-IM6	P-0018819	Cutaneous Melanoma	Metastasis	Liver	Liver	Trunk	Skin, trunk	Yes	NRAS_Q61	6.05288666489
+P-0018843-T01-IM6	P-0018843	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	RAS_OTHER	21.6174523746
+P-0019239-T01-IM6	P-0019239	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	No	BRAF_CLASS_1_Other	6.91758475987
+P-0020127-T01-IM6	P-0020127	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	NRAS_Q61	16.4292638047
+P-0020288-T03-IM6	P-0020288	Cutaneous Melanoma	Metastasis	Lung	Lung	Trunk	Skin, trunk	Yes	NRAS_Q61	31.1291314194
+P-0020768-T01-IM6	P-0020768	Cutaneous Melanoma	Metastasis	Liver	Liver	Trunk	Skin, trunk	Yes	BRAF_CLASS_1_V600E	2.59409428495
+P-0020885-T01-IM6	P-0020885	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	BRAF_CLASS_1_V600E	6.05288666489
+P-0020913-T01-IM6	P-0020913	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	19.8880561846
+P-0020957-T01-IM6	P-0020957	Cutaneous Melanoma	Metastasis	Lung	Lung	Trunk	Skin, trunk	Unknown	NF1	44.0996028442
+P-0021440-T01-IM6	P-0021440	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	4.32349047492
+P-0021469-T01-IM6	P-0021469	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	BRAF_CLASS_2_3	2.59409428495
+P-0021934-T01-IM6	P-0021934	Cutaneous Melanoma	Metastasis	Ileum	Other Visceral	Trunk	Skin, trunk	Unknown	Other_Driver	6.05288666489
+P-0021995-T01-IM6	P-0021995	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	NRAS_Q61	29.3997352294
+P-0022366-T01-IM6	P-0022366	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	4.32349047492
+P-0022759-T01-IM6	P-0022759	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	NRAS_Q61	14.6998676147
+P-0022827-T03-IM6	P-0022827	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	NF1	38.9114142743
+P-0022886-T01-IM6	P-0022886	Cutaneous Melanoma	Metastasis	Small Bowel	Other Visceral	Trunk	Skin, trunk	No	Unknown_Driver	19.8880561846
+P-0022986-T01-IM6	P-0022986	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Unknown	BRAF_CLASS_1_V600E	11.2410752348
+P-0023032-T01-IM6	P-0023032	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	NRAS_Q61	17.2939618997
+P-0023041-T01-IM6	P-0023041	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	Yes	NF1	58.7994704589
+P-0023378-T01-IM6	P-0023378	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Unknown	BRAF_CLASS_2_3	17.2939618997
+P-0023775-T01-IM6	P-0023775	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	BRAF_CLASS_1_V600E	5.1881885699
+P-0024070-T01-IM6	P-0024070	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	NF1	50.1524895091
+P-0024121-T01-IM6	P-0024121	Cutaneous Melanoma	Metastasis	Brain	Brain	Trunk	Skin, trunk	No	NF1	42.3702066542
+P-0024188-T01-IM6	P-0024188	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Unknown	NRAS_Q61	21.6174523746
+P-0024221-T01-IM6	P-0024221	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	BRAF_CLASS_1_V600E	6.05288666489
+P-0024344-T01-IM6	P-0024344	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	No	NRAS_Q61	12.9704714248
+P-0024769-T01-IM6	P-0024769	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	Unknown	NRAS_Q61	12.1057733298
+P-0024771-T01-IM6	P-0024771	Cutaneous Melanoma	Metastasis	Lung	Lung	Trunk	Skin, trunk	Unknown	BRAF_CLASS_1_V600E	5.1881885699
+P-0024994-T01-IM6	P-0024994	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	4.32349047492
+P-0025164-T01-IM6	P-0025164	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	BRAF_CLASS_1_Other	35.4526218943
+P-0025541-T01-IM6	P-0025541	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	Yes	BRAF_CLASS_1_V600E	11.2410752348
+P-0025561-T01-IM6	P-0025561	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	BRAF_CLASS_2_3	5.1881885699
+P-0025608-T01-IM6	P-0025608	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Trunk	Skin, trunk	Yes	BRAF_CLASS_1_V600E	5.1881885699
+P-0025733-T01-IM6	P-0025733	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	NRAS_Q61	8.64698094984
+P-0025878-T01-IM6	P-0025878	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	NRAS_Q61	2.59409428495
+P-0025907-N01-IM6	P-0025907-N01-IM6	Cutaneous Melanoma	Metastasis	Epidural	Other Visceral	Trunk	Skin, trunk	Unknown	BRAF_CLASS_1_V600E	3.45879237993
+P-0026030-T01-IM6	P-0026030	Cutaneous Melanoma	Metastasis	Lymph Node, Non-Regional	Soft Tissue / Distant LN	Trunk	Skin, trunk	No	NF1	24.2115466595
+P-0026314-T01-IM6	P-0026314	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	No	NRAS_Q61	5.1881885699
+P-0026488-T02-IM6	P-0026488	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Trunk	Skin, trunk	No	Other_Driver	24.2115466595
+P-0026715-T01-IM6	P-0026715	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	6.05288666489
+P-0027588-T01-IM6	P-0027588	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Trunk	Skin, trunk	Yes	Unknown_Driver	1.72939618997
+P-0027768-T01-IM6	P-0027768	Cutaneous Melanoma	Metastasis	Liver	Liver	Trunk	Skin, trunk	No	BRAF_CLASS_1_Other	18.1586599947
+P-0027808-T01-IM6	P-0027808	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	Yes	NRAS_Q61	15.5645657097
+P-0028067-T01-IM6	P-0028067	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	BRAF_CLASS_1_Other	6.05288666489
+P-0028316-T01-IM6	P-0028316	Cutaneous Melanoma	Metastasis	Small Bowel	Other Visceral	Trunk	Skin, trunk	No	NRAS_Q61	4.32349047492
+P-0029242-T01-IM6	P-0029242	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Unknown	NRAS_Q61	4.32349047492
+P-0029544-T01-IM6	P-0029544	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	Yes	Other_Driver	6.05288666489
+P-0029808-T01-IM6	P-0029808	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	6.91758475987
+P-0030209-T01-IM6	P-0030209	Cutaneous Melanoma	Metastasis	Lymph Node, Non-Regional	Soft Tissue / Distant LN	Trunk	Skin, trunk	Yes	NF1	25.9409428495
+P-0030237-T01-IM6	P-0030237	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	BRAF_CLASS_2_3	0.0
+P-0030248-T01-IM6	P-0030248	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	NRAS_Q61	5.1881885699
+P-0031177-T01-IM6	P-0031177	Cutaneous Melanoma	Metastasis	Adrenal Gland	Other Visceral	Trunk	Skin, trunk	Unknown	BRAF_CLASS_1_V600E	9.51167904482
+P-0031887-T01-IM6	P-0031887	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	NRAS_Q61	12.1057733298
+P-0032800-T01-IM6	P-0032800	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	NRAS_Q61	20.7527542796
+P-0032845-T01-IM6	P-0032845	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	Yes	NRAS_Q61	17.2939618997
+P-0032896-T01-IM6	P-0032896	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	NRAS_Q61	6.91758475987
+P-0033003-T01-IM6	P-0033003	Cutaneous Melanoma	Metastasis	Small Bowel	Other Visceral	Trunk	Skin, trunk	Unknown	NF1	57.9347723639
+P-0033074-T01-IM6	P-0033074	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	BRAF_CLASS_1_V600E	6.05288666489
+P-0033354-T01-IM6	P-0033354	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	Yes	BRAF_CLASS_1_V600E	2.59409428495
+P-0033610-T01-IM6	P-0033610	Cutaneous Melanoma	Metastasis	Liver	Liver	Trunk	Skin, trunk	Unknown	BRAF_CLASS_1_V600E	3.45879237993
+P-0033965-T01-IM6	P-0033965	Cutaneous Melanoma	Metastasis	Brain	Brain	Trunk	Skin, trunk	No	BRAF_CLASS_2_3	15.5645657097
+P-0034034-T01-IM6	P-0034034	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	Yes	NRAS_Q61	6.05288666489
+P-0034168-T01-IM6	P-0034168	Cutaneous Melanoma	Metastasis	Small Bowel	Other Visceral	Trunk	Skin, trunk	No	BRAF_CLASS_2_3	4.32349047492
+P-0034178-T01-IM6	P-0034178	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	6.91758475987
+P-0034370-T01-IM6	P-0034370	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Unknown	NRAS_Q61	12.9704714248
+P-0034697-T01-IM6	P-0034697	Cutaneous Melanoma	Metastasis	Pleura	Lung	Trunk	Skin, trunk	No	NF1	19.0233580896
+P-0035069-T01-IM6	P-0035069	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	Yes	NRAS_Q61	0.864698094984
+P-0035974-T01-IM6	P-0035974	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	BRAF_CLASS_2_3	55.340678079
+P-0036089-T01-IM6	P-0036089	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	7.78228285485
+P-0036712-T01-IM6	P-0036712	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	10.3763771398
+P-0036873-T01-IM6	P-0036873	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	Yes	Other_Driver	9.51167904482
+P-0037116-T01-IM6	P-0037116	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	6.05288666489
+P-0037130-T01-IM6	P-0037130	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	NF1	44.0996028442
+P-0039052-T01-IM6	P-0039052	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	Yes	NRAS_Q61	22.4821504696
+P-0039162-T01-IM6	P-0039162	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	2.59409428495
+P-0039410-T01-IM6	P-0039410	Cutaneous Melanoma	Metastasis	Not Applicable	Soft Tissue / Distant LN	Trunk	Skin, trunk	Unknown	BRAF_CLASS_1_V600E	9.51167904482
+P-0039447-T01-IM6	P-0039447	Cutaneous Melanoma	Metastasis	Lung	Lung	Trunk	Skin, trunk	Unknown	BRAF_CLASS_1_V600E	13.8351695197
+P-0039629-T01-IM6	P-0039629	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	No	NRAS_Q61	4.32349047492
+P-0039787-T01-IM6	P-0039787	Cutaneous Melanoma	Metastasis	Lung	Lung	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	6.05288666489
+P-0040076-T01-IM6	P-0040076	Cutaneous Melanoma	Primary	Not Applicable	NA	Trunk	Skin, trunk	No	BRAF_CLASS_1_V600E	9.51167904482
+P-0000697-T01-IM3	P-0000697	Cutaneous Melanoma	Metastasis	Lymph Node, Non-Regional	Soft Tissue / Distant LN	Upper Extremity	Skin, arm/shoulder	Unknown	NF1	7.76408710418
+P-0001081-T01-IM3	P-0001081	Cutaneous Melanoma	Metastasis	Ovary	Other Visceral	Upper Extremity	Skin, arm/shoulder	No	Other_Driver	45.4753673245
+P-0001560-T01-IM3	P-0001560	Cutaneous Melanoma	Metastasis	Lung	Lung	Upper Extremity	Skin, arm/shoulder	Unknown	NRAS_Q61	24.4014166131
+P-0001773-T01-IM3	P-0001773	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Upper Extremity	Skin, arm/shoulder	Unknown	BRAF_CLASS_1_V600E	15.5281742084
+P-0002353-T01-IM3	P-0002353	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Upper Extremity	Skin, arm/shoulder	Unknown	NRAS_Q61	18.8556401102
+P-0002440-T01-IM3	P-0002440	Cutaneous Melanoma	Metastasis	Lung	Lung	Upper Extremity	Skin, arm/shoulder	No	NRAS_Q61	22.183106012
+P-0003620-T02-IM5	P-0003620	Cutaneous Melanoma	Metastasis	Brain	Brain	Upper Extremity	Skin, arm/shoulder	Yes	KIT_PDGFRA	20.5531136499
+P-0003921-T01-IM5	P-0003921	Cutaneous Melanoma	Metastasis	Brain	Brain	Upper Extremity	Skin, arm/shoulder	Unknown	BRAF_CLASS_1_V600E	14.6807954642
+P-0004142-T01-IM5	P-0004142	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Upper Extremity	Skin, arm/shoulder	No	NRAS_Q61	22.5105530451
+P-0004349-T01-IM5	P-0004349	Cutaneous Melanoma	Metastasis	Brain	Brain	Upper Extremity	Skin, arm/shoulder	Yes	BRAF_CLASS_1_V600E	5.87231818569
+P-0004700-T02-IM5	P-0004700	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	Yes	NRAS_Q61	2.93615909284
+P-0004914-T01-IM5	P-0004914	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	No	NRAS_Q61	23.4892727428
+P-0005109-T01-IM5	P-0005109	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	Yes	BRAF_CLASS_2_3	16.6382348595
+P-0005118-T01-IM5	P-0005118	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	Unknown	RAS_OTHER	16.6382348595
+P-0005493-T01-IM5	P-0005493	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	No	BRAF_CLASS_1_V600E	6.8510378833
+P-0006034-T01-IM5	P-0006034	Cutaneous Melanoma	Metastasis	Lymph Node, Non-Regional	Soft Tissue / Distant LN	Upper Extremity	Skin, arm/shoulder	No	RAS_OTHER	43.063666695
+P-0006193-T01-IM5	P-0006193	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	No	BRAF_CLASS_1_V600E	9.78719697615
+P-0006621-T01-IM5	P-0006621	Cutaneous Melanoma	Primary	Not Applicable	NA	Upper Extremity	Skin, arm/shoulder	Yes	NRAS_Q61	74.3826970187
+P-0006796-T01-IM5	P-0006796	Cutaneous Melanoma	Metastasis	Bone	Bone	Upper Extremity	Skin, arm/shoulder	No	NRAS_Q61	35.2339091141
+P-0006973-T01-IM5	P-0006973	Cutaneous Melanoma	Metastasis	Pelvis	Soft Tissue / Distant LN	Upper Extremity	Skin, arm/shoulder	Unknown	NRAS_Q61	10.7659166738
+P-0007232-T02-IM6	P-0007232	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	No	NRAS_Q61	3.45879237993
+P-0007561-T01-IM5	P-0007561	Cutaneous Melanoma	Metastasis	Brain	Brain	Upper Extremity	Skin, arm/shoulder	No	NF1	33.2764697189
+P-0008080-T01-IM5	P-0008080	Cutaneous Melanoma	Metastasis	Stomach	Other Visceral	Upper Extremity	Skin, arm/shoulder	No	NF1	46.9785454855
+P-0008403-T01-IM5	P-0008403	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	No	NRAS_Q61	20.5531136499
+P-0008490-T01-IM5	P-0008490	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Upper Extremity	Skin, arm/shoulder	No	RAS_OTHER	5.87231818569
+P-0008728-T01-IM5	P-0008728	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Upper Extremity	Skin, arm/shoulder	No	NF1	44.0423863927
+P-0008997-T01-IM5	P-0008997	Cutaneous Melanoma	Metastasis	Liver	Liver	Upper Extremity	Skin, arm/shoulder	No	NF1	63.616780345
+P-0009245-T01-IM5	P-0009245	Cutaneous Melanoma	Metastasis	Lung	Lung	Upper Extremity	Skin, arm/shoulder	Yes	NF1	23.4892727428
+P-0009311-T01-IM5	P-0009311	Cutaneous Melanoma	Metastasis	Lymph node, regional	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	No	NF1	31.3190303237
+P-0009412-T01-IM5	P-0009412	Cutaneous Melanoma	Metastasis	Lung	Lung	Upper Extremity	Skin, arm/shoulder	No	BRAF_CLASS_1_V600E	1.95743939523
+P-0009744-T01-IM5	P-0009744	Cutaneous Melanoma	Metastasis	Lung	Lung	Upper Extremity	Skin, arm/shoulder	No	NRAS_Q61	16.6382348595
+P-0010249-T01-IM5	P-0010249	Cutaneous Melanoma	Metastasis	Muscle	Other Visceral	Upper Extremity	Skin, arm/shoulder	No	NF1	19.5743939523
+P-0010847-T01-IM5	P-0010847	Cutaneous Melanoma	Primary	Not Applicable	NA	Upper Extremity	Skin, arm/shoulder	No	NF1	19.5743939523
+P-0011594-T01-IM5	P-0011594	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	No	BRAF_CLASS_1_V600E	11.7446363714
+P-0012407-T01-IM5	P-0012407	Cutaneous Melanoma	Metastasis	Lung	Lung	Upper Extremity	Skin, arm/shoulder	No	NRAS_Q61	22.5105530451
+P-0012551-T01-IM5	P-0012551	Cutaneous Melanoma	Metastasis	Lung	Lung	Upper Extremity	Skin, arm/shoulder	No	BRAF_CLASS_1_V600E	10.7659166738
+P-0012783-T01-IM5	P-0012783	Cutaneous Melanoma	Primary	Not Applicable	NA	Upper Extremity	Skin, arm/shoulder	Yes	BRAF_CLASS_1_Other	17.6169545571
+P-0013341-T01-IM5	P-0013341	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	No	BRAF_CLASS_1_V600E	17.6169545571
+P-0013448-T01-IM5	P-0013448	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Upper Extremity	Skin, arm/shoulder	Yes	NRAS_Q61	13.7020757666
+P-0013481-T01-IM5	P-0013481	Cutaneous Melanoma	Metastasis	Lung	Lung	Upper Extremity	Skin, arm/shoulder	Yes	NF1	10.7659166738
+P-0014047-T03-IM6	P-0014047	Cutaneous Melanoma	Metastasis	Small Intestine	Other Visceral	Upper Extremity	Skin, arm/shoulder	Yes	NRAS_Q61	17.2939618997
+P-0014208-T01-IM6	P-0014208	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	Unknown	RAS_OTHER	19.0233580896
+P-0014227-T01-IM6	P-0014227	Cutaneous Melanoma	Primary	Not Applicable	NA	Upper Extremity	Skin, arm/shoulder	Yes	NF1	38.0467161793
+P-0014229-T01-IM6	P-0014229	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Upper Extremity	Skin, arm/shoulder	No	NRAS_Q61	29.3997352294
+P-0014392-T01-IM6	P-0014392	Cutaneous Melanoma	Primary	Not Applicable	NA	Upper Extremity	Skin, arm/shoulder	No	NF1	25.0762447545
+P-0015386-T01-IM6	P-0015386	Cutaneous Melanoma	Metastasis	Brain	Brain	Upper Extremity	Skin, arm/shoulder	No	NF1	47.5583952241
+P-0015612-T01-IM6	P-0015612	Cutaneous Melanoma	Metastasis	Liver	Liver	Upper Extremity	Skin, arm/shoulder	No	Unknown_Driver	19.8880561846
+P-0015855-T01-IM6	P-0015855	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	No	NRAS_Q61	10.3763771398
+P-0015917-T01-IM6	P-0015917	Cutaneous Melanoma	Primary	Not Applicable	NA	Upper Extremity	Skin, arm/shoulder	Yes	NRAS_Q61	41.5055085592
+P-0016027-T01-IM6	P-0016027	Cutaneous Melanoma	Metastasis	Lung	Lung	Upper Extremity	Skin, arm/shoulder	No	NF1	18.1586599947
+P-0016177-T01-IM6	P-0016177	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	Unknown	BRAF_CLASS_1_V600E	4.32349047492
+P-0016197-T01-IM6	P-0016197	Cutaneous Melanoma	Metastasis	Brain	Brain	Upper Extremity	Skin, arm/shoulder	Yes	NRAS_Q61	26.8056409445
+P-0016800-T01-IM6	P-0016800	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Upper Extremity	Skin, hand	Unknown	NRAS_Q61	5.1881885699
+P-0017384-T01-IM6	P-0017384	Cutaneous Melanoma	Primary	Not Applicable	NA	Upper Extremity	Skin, hand	No	BRAF_CLASS_2_3	3.45879237993
+P-0017690-T04-IM6	P-0017690	Cutaneous Melanoma	Primary	Not Applicable	NA	Upper Extremity	Skin, arm/shoulder	No	NRAS_Q61	7.78228285485
+P-0018042-T01-IM6	P-0018042	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	No	RAS_OTHER	29.3997352294
+P-0018466-T01-IM6	P-0018466	Cutaneous Melanoma	Metastasis	Lung	Lung	Upper Extremity	Skin, arm/shoulder	Yes	NRAS_Q61	7.78228285485
+P-0019333-T01-IM6	P-0019333	Cutaneous Melanoma	Metastasis	Lung	Lung	Upper Extremity	Skin, arm/shoulder	No	NF1	37.1820180843
+P-0019379-T01-IM6	P-0019379	Cutaneous Melanoma	Metastasis	Retroperitoneum	Soft Tissue / Distant LN	Upper Extremity	Skin, arm/shoulder	No	NF1	19.0233580896
+P-0019720-T01-IM6	P-0019720	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Upper Extremity	Skin, arm/shoulder	No	NF1	35.4526218943
+P-0020307-T01-IM6	P-0020307	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	Yes	BRAF_CLASS_1_Other	62.2582628388
+P-0021458-T01-IM6	P-0021458	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	Yes	BRAF_CLASS_2_3	17.2939618997
+P-0022384-T01-IM6	P-0022384	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	No	NRAS_Q61	17.2939618997
+P-0022670-T01-IM6	P-0022670	Cutaneous Melanoma	Primary	Not Applicable	NA	Upper Extremity	Skin, hand	Yes	BRAF_CLASS_1_V600E	3.45879237993
+P-0022807-T04-IM6	P-0022807	Cutaneous Melanoma	Primary	Not Applicable	NA	Upper Extremity	Skin, arm/shoulder	No	RAS_OTHER	16.4292638047
+P-0023163-T01-IM6	P-0023163	Cutaneous Melanoma	Metastasis	Adrenal Gland	Other Visceral	Upper Extremity	Skin, arm/shoulder	Yes	NF1	73.4993380736
+P-0023973-T01-IM6	P-0023973	Cutaneous Melanoma	Metastasis	Lung	Lung	Upper Extremity	Skin, arm/shoulder	No	NF1	23.3468485646
+P-0024166-T02-IM6	P-0024166	Cutaneous Melanoma	Primary	Not Applicable	NA	Upper Extremity	Skin, arm/shoulder	No	NRAS_Q61	19.8880561846
+P-0024305-T01-IM6	P-0024305	Cutaneous Melanoma	Metastasis	Brain	Brain	Upper Extremity	Skin, arm/shoulder	Yes	BRAF_CLASS_1_Other	14.6998676147
+P-0025347-T01-IM6	P-0025347	Cutaneous Melanoma	Metastasis	Lung	Lung	Upper Extremity	Skin, arm/shoulder	Unknown	BRAF_CLASS_2_3	23.3468485646
+P-0025565-T01-IM6	P-0025565	Cutaneous Melanoma	Metastasis	Adrenal Gland	Other Visceral	Upper Extremity	Skin, arm/shoulder	Yes	BRAF_CLASS_1_V600E	13.8351695197
+P-0026008-T01-IM6	P-0026008	Cutaneous Melanoma	Metastasis	Liver	Liver	Upper Extremity	Skin, arm/shoulder	No	NF1	71.7699418836
+P-0026789-T01-IM6	P-0026789	Cutaneous Melanoma	Metastasis	Lung	Lung	Upper Extremity	Skin, arm/shoulder	Yes	NRAS_Q61	12.1057733298
+P-0027104-T01-IM6	P-0027104	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	Unknown	NRAS_Q61	9.51167904482
+P-0027707-T01-IM6	P-0027707	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	No	NF1	11.2410752348
+P-0027716-T01-IM6	P-0027716	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Upper Extremity	Skin, arm/shoulder	No	BRAF_CLASS_1_Other	22.4821504696
+P-0027739-T01-IM6	P-0027739	Cutaneous Melanoma	Primary	Not Applicable	NA	Upper Extremity	Skin, arm/shoulder	Yes	BRAF_CLASS_1_V600E	8.64698094984
+P-0028040-T01-IM6	P-0028040	Cutaneous Melanoma	Primary	Not Applicable	NA	Upper Extremity	Skin, arm/shoulder	No	BRAF_CLASS_1_V600E	12.9704714248
+P-0028078-T01-IM6	P-0028078	Cutaneous Melanoma	Metastasis	Lung	Lung	Upper Extremity	Skin, arm/shoulder	Unknown	NRAS_Q61	8.64698094984
+P-0028681-T01-IM6	P-0028681	Cutaneous Melanoma	Metastasis	Lymph Node, Non-Regional	Soft Tissue / Distant LN	Upper Extremity	Skin, arm/shoulder	Unknown	NF1	19.8880561846
+P-0028849-T02-IM6	P-0028849	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	Unknown	BRAF_CLASS_1_V600E	12.9704714248
+P-0029764-T01-IM6	P-0029764	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	Yes	NF1	30.2644333244
+P-0029989-T01-IM6	P-0029989	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	Unknown	RAS_OTHER	11.2410752348
+P-0030804-T01-IM6	P-0030804	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	No	BRAF_CLASS_1_V600E	12.9704714248
+P-0030878-T01-IM6	P-0030878	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Upper Extremity	Skin, arm/shoulder	Unknown	NRAS_Q61	1.72939618997
+P-0033097-T01-IM6	P-0033097	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	No	BRAF_CLASS_1_V600E	13.8351695197
+P-0033292-T01-IM6	P-0033292	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	Yes	BRAF_CLASS_1_V600E	4.32349047492
+P-0033795-T01-IM6	P-0033795	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	Yes	NRAS_Q61	2.59409428495
+P-0034234-T01-IM6	P-0034234	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	Yes	NRAS_Q61	15.5645657097
+P-0034282-T01-IM6	P-0034282	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	No	RAS_OTHER	23.3468485646
+P-0034283-T01-IM6	P-0034283	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	No	BRAF_CLASS_2_3	38.9114142743
+P-0034392-T01-IM6	P-0034392	Cutaneous Melanoma	Primary	Not Applicable	NA	Upper Extremity	Skin, arm/shoulder	Yes	NRAS_Q61	4.32349047492
+P-0035511-T01-IM6	P-0035511	Cutaneous Melanoma	Metastasis	Brain	Brain	Upper Extremity	Skin, arm/shoulder	No	RAS_OTHER	14.6998676147
+P-0036241-T01-IM6	P-0036241	Cutaneous Melanoma	Primary	Not Applicable	NA	Upper Extremity	Skin, arm/shoulder	Yes	BRAF_CLASS_1_Other	15.5645657097
+P-0037118-T01-IM6	P-0037118	Cutaneous Melanoma	Primary	Not Applicable	NA	Upper Extremity	Skin, arm/shoulder	Yes	NRAS_Q61	16.4292638047
+P-0037606-T02-IM6	P-0037606	Cutaneous Melanoma	Metastasis	Lung	Lung	Upper Extremity	Skin, arm/shoulder	No	NF1	34.5879237993
+P-0037755-T01-IM6	P-0037755	Cutaneous Melanoma	Primary	Not Applicable	NA	Upper Extremity	Skin, arm/shoulder	Yes	NRAS_Q61	8.64698094984
+P-0037913-T01-IM6	P-0037913	Cutaneous Melanoma	Primary	Not Applicable	NA	Upper Extremity	Skin, arm/shoulder	No	NF1	41.5055085592
+P-0039360-T01-IM6	P-0039360	Cutaneous Melanoma	Metastasis	Brain	Brain	Upper Extremity	Skin, arm/shoulder	No	NF1	10.3763771398
+P-0039415-T01-IM6	P-0039415	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Upper Extremity	Skin, arm/shoulder	No	BRAF_CLASS_2_3	26.8056409445
+P-0039426-T01-IM6	P-0039426	Cutaneous Melanoma	Metastasis	Lung	Lung	Upper Extremity	Skin, arm/shoulder	No	NF1	23.3468485646
+P-0040265-T01-IM6	P-0040265	Cutaneous Melanoma	Primary	Not Applicable	NA	Upper Extremity	Skin, arm/shoulder	Yes	BRAF_CLASS_1_V600E	13.8351695197
+P-0000865-T01-IM3	P-0000865	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Yes	NRAS_Q61	25.5105719137
+P-0001530-T01-IM3	P-0001530	Cutaneous Melanoma	Metastasis	Brain	Brain	Lower Extremity	Skin, leg/hip	Unknown	NRAS_Q61	12.2007083066
+P-0001706-T01-IM3	P-0001706	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	NRAS_Q61	22.183106012
+P-0002706-T01-IM3	P-0002706	Cutaneous Melanoma	Metastasis	Brain	Brain	Lower Extremity	Skin, leg/hip	No	Unknown_Driver	17.7464848096
+P-0003010-T01-IM3	P-0003010	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	Other_Driver	4.43662120239
+P-0003358-T01-IM5	P-0003358	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	NRAS_Q61	18.5956742547
+P-0003372-T01-IM5	P-0003372	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Yes	BRAF_CLASS_1_V600E	3.91487879046
+P-0003966-T01-IM5	P-0003966	Cutaneous Melanoma	Metastasis	Lung	Lung	Lower Extremity	Skin, foot	No	BRAF_CLASS_1_V600E	5.87231818569
+P-0004048-T01-IM5	P-0004048	Cutaneous Melanoma	Metastasis	Brain	Brain	Lower Extremity	Skin, leg/hip	Unknown	NRAS_Q61	0.978719697615
+P-0004437-T01-IM5	P-0004437	Cutaneous Melanoma	Primary	Not Applicable	NA	Lower Extremity	Skin, leg/hip	Yes	NRAS_Q61	13.7020757666
+P-0004518-T01-IM5	P-0004518	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	NRAS_Q61	24.4679924404
+P-0005129-T01-IM5	P-0005129	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Yes	NRAS_Q61	8.80847727853
+P-0005144-T01-IM5	P-0005144	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Yes	Other_Driver	5.87231818569
+P-0005146-T01-IM5	P-0005146	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Lower Extremity	Skin, foot	No	KIT_PDGFRA	8.80847727853
+P-0005352-T01-IM5	P-0005352	Cutaneous Melanoma	Metastasis	Liver	Liver	Lower Extremity	Skin, leg/hip	No	NRAS_Q61	9.78719697615
+P-0006192-T01-IM5	P-0006192	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Lower Extremity	Skin, leg/hip	Yes	Unknown_Driver	6.8510378833
+P-0006719-T01-IM5	P-0006719	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Unknown	NF1	38.170068207
+P-0007142-T01-IM5	P-0007142	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Unknown	BRAF_CLASS_1_V600E	4.89359848807
+P-0007238-T01-IM5	P-0007238	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	NRAS_Q61	1.95743939523
+P-0007970-T01-IM5	P-0007970	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	BRAF_CLASS_1_V600E	11.7446363714
+P-0007980-T01-IM5	P-0007980	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Yes	Other_Driver	9.78719697615
+P-0007986-T01-IM5	P-0007986	Cutaneous Melanoma	Primary	Not Applicable	NA	Lower Extremity	Skin, leg/hip	No	NRAS_Q61	5.87231818569
+P-0008009-T01-IM5	P-0008009	Cutaneous Melanoma	Metastasis	Lymph node, regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Yes	NRAS_Q61	8.80847727853
+P-0008050-T01-IM5	P-0008050	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	BRAF_CLASS_1_V600E	0.978719697615
+P-0008659-T01-IM5	P-0008659	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	NRAS_Q61	8.80847727853
+P-0008946-T01-IM5	P-0008946	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	RAS_OTHER	15.6595151618
+P-0009180-T01-IM5	P-0009180	Cutaneous Melanoma	Metastasis	Lymph node, regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	BRAF_CLASS_1_V600E	1.95743939523
+P-0009308-T01-IM5	P-0009308	Cutaneous Melanoma	Metastasis	Lymph node, regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	NRAS_Q61	0.978719697615
+P-0009589-T01-IM5	P-0009589	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Yes	Unknown_Driver	3.91487879046
+P-0010495-T01-IM5	P-0010495	Cutaneous Melanoma	Metastasis	Brain	Brain	Lower Extremity	Skin, leg/hip	Yes	NRAS_Q61	3.91487879046
+P-0010818-T01-IM5	P-0010818	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	Unknown_Driver	15.6595151618
+P-0010915-T01-IM5	P-0010915	Cutaneous Melanoma	Primary	Not Applicable	NA	Lower Extremity	Skin, leg/hip	Yes	BRAF_CLASS_2_3	18.5956742547
+P-0010937-T01-IM5	P-0010937	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	RAS_OTHER	36.2126288117
+P-0011081-T01-IM5	P-0011081	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Lower Extremity	Skin, leg/hip	Unknown	NRAS_Q61	7.82975758092
+P-0011297-T02-IM5	P-0011297	Cutaneous Melanoma	Metastasis	Ileum	Other Visceral	Lower Extremity	Skin, leg/hip	Yes	NRAS_Q61	3.91487879046
+P-0011476-T01-IM5	P-0011476	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	BRAF_CLASS_1_V600E	6.8510378833
+P-0012884-T01-IM5	P-0012884	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Lower Extremity	Skin, leg/hip	No	BRAF_CLASS_2_3	0.978719697615
+P-0013451-T01-IM5	P-0013451	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Lower Extremity	Skin, leg/hip	Unknown	Other_Driver	2.93615909284
+P-0013525-T01-IM5	P-0013525	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Lower Extremity	Skin, leg/hip	No	BRAF_CLASS_1_V600E	9.78719697615
+P-0013679-T01-IM5	P-0013679	Cutaneous Melanoma	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Unknown	NRAS_Q61	20.5531136499
+P-0014137-T01-IM5	P-0014137	Cutaneous Melanoma	Primary	Not Applicable	NA	Lower Extremity	Skin, foot	Yes	NRAS_Q61	24.4679924404
+P-0015010-T01-IM6	P-0015010	Cutaneous Melanoma	Primary	Not Applicable	NA	Lower Extremity	Skin, leg/hip	No	Other_Driver	1.72939618997
+P-0015106-T01-IM6	P-0015106	Cutaneous Melanoma	Primary	Not Applicable	NA	Lower Extremity	Skin, leg/hip	Yes	BRAF_CLASS_1_Other	20.7527542796
+P-0015462-T01-IM6	P-0015462	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	BRAF_CLASS_1_V600E	3.45879237993
+P-0015471-T01-IM6	P-0015471	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Yes	Unknown_Driver	1.72939618997
+P-0015827-T01-IM6	P-0015827	Cutaneous Melanoma	Primary	Not Applicable	NA	Lower Extremity	Skin, leg/hip	No	KIT_PDGFRA	34.5879237993
+P-0016347-T01-IM6	P-0016347	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	Other_Driver	25.0762447545
+P-0016596-T01-IM6	P-0016596	Cutaneous Melanoma	Primary	Not Applicable	NA	Lower Extremity	Skin, leg/hip	No	NRAS_Q61	27.6703390395
+P-0016853-T02-IM6	P-0016853	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	NRAS_Q61	13.8351695197
+P-0017003-T01-IM6	P-0017003	Cutaneous Melanoma	Primary	Not Applicable	NA	Lower Extremity	Skin, leg/hip	Yes	BRAF_CLASS_1_V600E	12.9704714248
+P-0017353-T01-IM6	P-0017353	Cutaneous Melanoma	Primary	Not Applicable	NA	Lower Extremity	Skin, leg/hip	Yes	BRAF_CLASS_1_V600E	5.1881885699
+P-0017512-T01-IM6	P-0017512	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	BRAF_CLASS_1_V600E	19.0233580896
+P-0017635-T01-IM5	P-0017635	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	BRAF_CLASS_1_Other	7.82975758092
+P-0018031-T01-IM6	P-0018031	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	NRAS_Q61	11.2410752348
+P-0019443-T01-IM6	P-0019443	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Yes	BRAF_CLASS_1_V600E	11.2410752348
+P-0019557-T01-IM6	P-0019557	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Yes	NRAS_Q61	14.6998676147
+P-0020319-T01-IM6	P-0020319	Cutaneous Melanoma	Metastasis	Bowel	Other Visceral	Lower Extremity	Skin, leg/hip	Yes	NRAS_Q61	19.0233580896
+P-0020382-T01-IM6	P-0020382	Cutaneous Melanoma	Local Recurrence	Not Applicable	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	RAS_OTHER	24.2115466595
+P-0020388-T01-IM6	P-0020388	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Yes	BRAF_CLASS_1_V600E	19.8880561846
+P-0020641-T01-IM6	P-0020641	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	BRAF_CLASS_2_3	14.6998676147
+P-0021121-T01-IM6	P-0021121	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Unknown	NRAS_Q61	19.8880561846
+P-0021174-T01-IM6	P-0021174	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	NRAS_Q61	13.8351695197
+P-0021365-T01-IM6	P-0021365	Cutaneous Melanoma	Primary	Not Applicable	NA	Lower Extremity	Skin, leg/hip	No	Other_Driver	0.0
+P-0021504-T01-IM6	P-0021504	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, foot	Yes	BRAF_CLASS_1_V600E	6.05288666489
+P-0021526-T01-IM6	P-0021526	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Yes	NRAS_Q61	23.3468485646
+P-0021584-T01-IM6	P-0021584	Cutaneous Melanoma	Primary	Not Applicable	NA	Lower Extremity	Skin, leg/hip	No	BRAF_CLASS_1_V600E	17.2939618997
+P-0021842-T01-IM6	P-0021842	Cutaneous Melanoma	Metastasis	Brain	Brain	Lower Extremity	Skin, leg/hip	Yes	NRAS_Q61	14.6998676147
+P-0022177-T01-IM6	P-0022177	Cutaneous Melanoma	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Lower Extremity	Skin, leg/hip	Yes	BRAF_CLASS_1_V600E	7.78228285485
+P-0022471-T01-IM6	P-0022471	Cutaneous Melanoma	Primary	Not Applicable	NA	Lower Extremity	Skin, leg/hip	Yes	NF1	22.4821504696
+P-0022570-T01-IM6	P-0022570	Cutaneous Melanoma	Metastasis	Lung	Lung	Lower Extremity	Skin, leg/hip	Yes	Unknown_Driver	6.91758475987
+P-0022702-T01-IM6	P-0022702	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	NRAS_Q61	18.1586599947
+P-0023055-T01-IM6	P-0023055	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Yes	BRAF_CLASS_1_V600E	0.864698094984
+P-0023356-T01-IM6	P-0023356	Cutaneous Melanoma	Metastasis		LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Yes	BRAF_CLASS_1_Other	49.2877914141
+P-0023645-T01-IM6	P-0023645	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Unknown	BRAF_CLASS_1_V600E	9.51167904482
+P-0023821-T01-IM6	P-0023821	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	BRAF_CLASS_2_3	9.51167904482
+P-0023993-T01-IM6	P-0023993	Cutaneous Melanoma	Metastasis	Lymph Node, Non-Regional	Soft Tissue / Distant LN	Lower Extremity	Skin, leg/hip	No	Unknown_Driver	3.45879237993
+P-0024110-T01-IM6	P-0024110	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Yes	BRAF_CLASS_1_V600E	4.32349047492
+P-0024301-T01-IM6	P-0024301	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	Unknown_Driver	4.32349047492
+P-0024339-T01-IM6	P-0024339	Cutaneous Melanoma	Primary	Not Applicable	NA	Lower Extremity	Skin, leg/hip	No	NF1	30.2644333244
+P-0024595-T01-IM6	P-0024595	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, foot	Yes	NRAS_Q61	1.72939618997
+P-0024605-T01-IM6	P-0024605	Cutaneous Melanoma	Metastasis	Liver	Liver	Lower Extremity	Skin, leg/hip	Unknown	NRAS_Q61	14.6998676147
+P-0025530-T01-IM6	P-0025530	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Unknown	NRAS_Q61	12.9704714248
+P-0025813-T01-IM6	P-0025813	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	Other_Driver	18.1586599947
+P-0026015-T01-IM6	P-0026015	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	NRAS_Q61	3.45879237993
+P-0026151-T01-IM6	P-0026151	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Yes	BRAF_CLASS_2_3	0.864698094984
+P-0026274-T02-IM6	P-0026274	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	KIT_PDGFRA	21.6174523746
+P-0026326-T01-IM6	P-0026326	Cutaneous Melanoma	Metastasis	Lymph Node, Non-Regional	Soft Tissue / Distant LN	Lower Extremity	Skin, leg/hip	Yes	NRAS_Q61	15.5645657097
+P-0027076-T01-IM6	P-0027076	Cutaneous Melanoma	Metastasis	Brain	Brain	Lower Extremity	Skin, leg/hip	Yes	BRAF_CLASS_1_V600E	5.1881885699
+P-0027084-T01-IM6	P-0027084	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	BRAF_CLASS_1_V600E	25.0762447545
+P-0027227-T01-IM6	P-0027227	Cutaneous Melanoma	Primary	Not Applicable	NA	Lower Extremity	Skin, leg/hip	No	BRAF_CLASS_1_V600E	10.3763771398
+P-0027875-T01-IM6	P-0027875	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Unknown	NRAS_Q61	8.64698094984
+P-0028041-T01-IM6	P-0028041	Cutaneous Melanoma	Primary	Not Applicable	NA	Lower Extremity	Skin, leg/hip	Yes	BRAF_CLASS_1_V600E	5.1881885699
+P-0029804-T01-IM6	P-0029804	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, foot	Yes	BRAF_CLASS_1_V600E	5.1881885699
+P-0031794-T01-IM6	P-0031794	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Yes	BRAF_CLASS_1_V600E	2.59409428495
+P-0032398-T01-IM6	P-0032398	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Yes	NRAS_Q61	26.8056409445
+P-0032937-T01-IM6	P-0032937	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Unknown	BRAF_CLASS_1_V600E	6.05288666489
+P-0033470-T01-IM6	P-0033470	Cutaneous Melanoma	Primary	Not Applicable	NA	Lower Extremity	Skin, leg/hip	Yes	NRAS_Q61	14.6998676147
+P-0033779-T01-IM6	P-0033779	Cutaneous Melanoma	Metastasis	Liver	Liver	Lower Extremity	Skin, leg/hip	No	BRAF_CLASS_1_V600E	3.45879237993
+P-0034042-T01-IM6	P-0034042	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	NF1	30.2644333244
+P-0035430-T01-IM6	P-0035430	Cutaneous Melanoma	Primary	Not Applicable	NA	Lower Extremity	Skin, leg/hip	Yes	Unknown_Driver	3.45879237993
+P-0035564-T01-IM6	P-0035564	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Yes	NRAS_Q61	14.6998676147
+P-0035595-T01-IM6	P-0035595	Cutaneous Melanoma	Metastasis	Brain	Brain	Lower Extremity	Skin, leg/hip	Yes	BRAF_CLASS_1_V600E	1.72939618997
+P-0036240-T01-IM6	P-0036240	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	BRAF_CLASS_1_V600E	13.8351695197
+P-0037749-T01-IM6	P-0037749	Cutaneous Melanoma	Primary	Not Applicable	NA	Lower Extremity	Skin, leg/hip	No	BRAF_CLASS_1_V600E	12.1057733298
+P-0037873-T01-IM6	P-0037873	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	No	NF1	28.5350371345
+P-0037955-T01-IM6	P-0037955	Cutaneous Melanoma	Primary	Not Applicable	NA	Lower Extremity	Skin, leg/hip	Yes	BRAF_CLASS_1_V600E	13.8351695197
+P-0038799-T01-IM6	P-0038799	Cutaneous Melanoma	Primary	Not Applicable	NA	Lower Extremity	Skin, leg/hip	No	KIT_PDGFRA	34.5879237993
+P-0038817-T01-IM6	P-0038817	Cutaneous Melanoma	Metastasis	Small Bowel	Other Visceral	Lower Extremity	Skin, leg/hip	No	Other_Driver	6.91758475987
+P-0039170-T01-IM6	P-0039170	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Unknown	NRAS_Q61	18.1586599947
+P-0040090-T01-IM6	P-0040090	Cutaneous Melanoma	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Lower Extremity	Skin, leg/hip	Unknown	BRAF_CLASS_1_V600E	13.8351695197
+P-0000596-T01-IM3	P-0000596	Melanoma of Unknown Primary	Metastasis	Parotid Gland	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	NF1	42.1479014227
+P-0000895-T01-IM3	P-0000895	Melanoma of Unknown Primary	Metastasis	Lymph Node, Non-Regional	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	NRAS_Q61	6.65493180359
+P-0001251-T01-IM3	P-0001251	Melanoma of Unknown Primary	Metastasis	Brain	Brain	Unknown	Unknown Primary	NA	NF1	80.9683369436
+P-0002018-T01-IM3	P-0002018	Melanoma of Unknown Primary	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	4.43662120239
+P-0002380-T01-IM3	P-0002380	Melanoma of Unknown Primary	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	9.98239770538
+P-0002418-T01-IM3	P-0002418	Melanoma of Unknown Primary	Metastasis	Retroperitoneal Mass	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	Other_Driver	3.32746590179
+P-0002437-T01-IM3	P-0002437	Melanoma of Unknown Primary	Metastasis	Lymph Node, Non-Regional	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	12.2007083066
+P-0002490-T01-IM3	P-0002490	Melanoma of Unknown Primary	Metastasis	Lung	Lung	Unknown	Unknown Primary	NA	RAS_OTHER	124.225393667
+P-0002504-T01-IM3	P-0002504	Melanoma of Unknown Primary	Metastasis	Lung	Lung	Unknown	Unknown Primary	NA	NF1	36.6021249197
+P-0003255-T01-IM5	P-0003255	Melanoma of Unknown Primary	Metastasis	Lymph Node, Non-Regional	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	9.78719697615
+P-0003560-T01-IM5	P-0003560	Melanoma of Unknown Primary	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	NF1	45.0211060903
+P-0003728-T01-IM5	P-0003728	Melanoma of Unknown Primary	Metastasis	Lymph Node, Non-Regional	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	RAS_OTHER	47.9572651831
+P-0003757-T01-IM5	P-0003757	Melanoma of Unknown Primary	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	BRAF_CLASS_2_3	8.80847727853
+P-0004236-T01-IM5	P-0004236	Melanoma of Unknown Primary	Metastasis	Brain	Brain	Unknown	Unknown Primary	NA	NF1	15.6595151618
+P-0004272-T01-IM5	P-0004272	Melanoma of Unknown Primary	Metastasis	Bone	Bone	Unknown	Unknown Primary	NA	NRAS_Q61	9.78719697615
+P-0004457-T01-IM5	P-0004457	Melanoma of Unknown Primary	Metastasis	Lymph Node, Non-Regional	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	NRAS_Q61	38.170068207
+P-0004650-T01-IM5	P-0004650	Melanoma of Unknown Primary	Metastasis	Liver	Liver	Unknown	Unknown Primary	NA	NF1	57.7444621593
+P-0005062-T01-IM5	P-0005062	Melanoma of Unknown Primary	Metastasis	Adrenal Gland	Other Visceral	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	0.978719697615
+P-0005383-T01-IM5	P-0005383	Melanoma of Unknown Primary	Metastasis	Brain	Brain	Unknown	Unknown Primary	NA	RAS_OTHER	21.5318333475
+P-0005725-T01-IM5	P-0005725	Melanoma of Unknown Primary	Metastasis	Bone	Bone	Unknown	Unknown Primary	NA	NF1	25.446712138
+P-0005733-T01-IM5	P-0005733	Melanoma of Unknown Primary	Metastasis	Lung	Lung	Unknown	Unknown Primary	NA	BRAF_CLASS_1_Other	17.6169545571
+P-0006423-T01-IM5	P-0006423	Melanoma of Unknown Primary	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	NRAS_Q61	10.7659166738
+P-0006541-T02-IM5	P-0006541	Melanoma of Unknown Primary	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	BRAF_CLASS_1_Other	31.3190303237
+P-0006624-T01-IM5	P-0006624	Melanoma of Unknown Primary	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	16.6382348595
+P-0006731-T01-IM5	P-0006731	Melanoma of Unknown Primary	Metastasis	Lymph Node, Non-Regional	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	14.6807954642
+P-0007291-T01-IM5	P-0007291	Melanoma of Unknown Primary	Metastasis	Lymph node, Non-regional	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	9.78719697615
+P-0007810-T02-IM5	P-0007810	Melanoma of Unknown Primary	Metastasis	Brain	Brain	Unknown	Unknown Primary	NA	Other_Driver	42.0849469974
+P-0008360-T01-IM5	P-0008360	Melanoma of Unknown Primary	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	9.78719697615
+P-0008912-T01-IM5	P-0008912	Melanoma of Unknown Primary	Metastasis	Lymph node, non-regional	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	NRAS_Q61	15.6595151618
+P-0009072-T01-IM5	P-0009072	Melanoma of Unknown Primary	Metastasis	Brain	Brain	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	3.91487879046
+P-0009076-T01-IM5	P-0009076	Melanoma of Unknown Primary	Metastasis	Brain	Brain	Unknown	Unknown Primary	NA	NF1	3.91487879046
+P-0009105-T01-IM5	P-0009105	Melanoma of Unknown Primary	Metastasis	Omentum	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	NF1	32.2977500213
+P-0009108-T01-IM5	P-0009108	Melanoma of Unknown Primary	Metastasis	Brain	Brain	Unknown	Unknown Primary	NA	NF1	39.1487879046
+P-0009324-T02-IM5	P-0009324	Melanoma of Unknown Primary	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	Unknown_Driver	22.5105530451
+P-0009697-T01-IM5	P-0009697	Melanoma of Unknown Primary	Metastasis	Testis	Other Visceral	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	2.93615909284
+P-0009950-T01-IM5	P-0009950	Melanoma of Unknown Primary	Metastasis	Brain	Brain	Unknown	Unknown Primary	NA	NF1	69.4890985306
+P-0010115-T01-IM5	P-0010115	Melanoma of Unknown Primary	Metastasis	Lung	Lung	Unknown	Unknown Primary	NA	NF1	51.8721439736
+P-0010340-T01-IM5	P-0010340	Melanoma of Unknown Primary	Metastasis	Brain	Brain	Unknown	Unknown Primary	NA	NF1	51.8721439736
+P-0010670-T01-IM5	P-0010670	Melanoma of Unknown Primary	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	12.723356069
+P-0010726-T01-IM5	P-0010726	Melanoma of Unknown Primary	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	NF1	92.9783712734
+P-0010848-T01-IM5	P-0010848	Melanoma of Unknown Primary	Metastasis	Brain	Brain	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	11.7446363714
+P-0011216-T01-IM5	P-0011216	Melanoma of Unknown Primary	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	17.6169545571
+P-0012119-T01-IM5	P-0012119	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	NRAS_Q61	14.6807954642
+P-0012315-T01-IM5	P-0012315	Melanoma of Unknown Primary	Metastasis	Brain	Brain	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	12.723356069
+P-0012529-T01-IM5	P-0012529	Melanoma of Unknown Primary	Metastasis	Adrenal Gland	Other Visceral	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	10.7659166738
+P-0012550-T01-IM5	P-0012550	Melanoma of Unknown Primary	Metastasis	Lung	Lung	Unknown	Unknown Primary	NA	NF1	57.7444621593
+P-0012822-T01-IM5	P-0012822	Melanoma of Unknown Primary	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	Unknown_Driver	0.0
+P-0012924-T01-IM5	P-0012924	Melanoma of Unknown Primary	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	Other_Driver	0.978719697615
+P-0013166-T01-IM5	P-0013166	Melanoma of Unknown Primary	Metastasis	Lung	Lung	Unknown	Unknown Primary	NA	BRAF_CLASS_1_Other	40.1275076022
+P-0013318-T01-IM5	P-0013318	Melanoma of Unknown Primary	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	NRAS_Q61	6.8510378833
+P-0013389-T01-IM5	P-0013389	Melanoma of Unknown Primary	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	BRAF_CLASS_2_3	5.87231818569
+P-0013413-T01-IM5	P-0013413	Melanoma of Unknown Primary	Metastasis	Lung	Lung	Unknown	Unknown Primary	NA	NRAS_Q61	24.4679924404
+P-0013598-T01-IM5	P-0013598	Melanoma of Unknown Primary	Metastasis	Lymph node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	BRAF_CLASS_2_3	16.6382348595
+P-0014159-T01-IM5	P-0014159	Melanoma of Unknown Primary	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	19.5743939523
+P-0014242-T01-IM6	P-0014242	Melanoma of Unknown Primary	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	RAS_OTHER	25.0762447545
+P-0014311-T01-IM6	P-0014311	Melanoma of Unknown Primary	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	Other_Driver	2.59409428495
+P-0014379-T01-IM6	P-0014379	Melanoma of Unknown Primary	Metastasis	Lung	Lung	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	0.864698094984
+P-0014449-T01-IM6	P-0014449	Melanoma of Unknown Primary	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	Unknown_Driver	1.72939618997
+P-0014910-T01-IM6	P-0014910	Melanoma of Unknown Primary	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	NRAS_Q61	34.5879237993
+P-0014969-T01-IM6	P-0014969	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	BRAF_CLASS_2_3	10.3763771398
+P-0015415-T01-IM6	P-0015415	Melanoma of Unknown Primary	Metastasis	Brain	Brain	Unknown	Unknown Primary	NA	RAS_OTHER	77.8228285485
+P-0015438-T01-IM6	P-0015438	Melanoma of Unknown Primary	Metastasis	Liver	Liver	Unknown	Unknown Primary	NA	NF1	66.5817533137
+P-0015511-T01-IM6	P-0015511	Melanoma of Unknown Primary	Metastasis	Brain	Brain	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	12.9704714248
+P-0015513-T01-IM6	P-0015513	Melanoma of Unknown Primary	Metastasis	Bone	Bone	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	5.1881885699
+P-0015526-T01-IM6	P-0015526	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	NF1	31.9938295144
+P-0015694-T01-IM6	P-0015694	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	NRAS_Q61	15.5645657097
+P-0015718-T01-IM6	P-0015718	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	NF1	22.4821504696
+P-0015832-T01-IM6	P-0015832	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	NF1	35.4526218943
+P-0015895-T01-IM6	P-0015895	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	13.8351695197
+P-0016282-T01-IM6	P-0016282	Melanoma of Unknown Primary	Metastasis	Lung	Lung	Unknown	Unknown Primary	NA	NF1	25.9409428495
+P-0016327-T01-IM6	P-0016327	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	NRAS_Q61	18.1586599947
+P-0017047-T01-IM6	P-0017047	Melanoma of Unknown Primary	Metastasis	Liver	Liver	Unknown	Unknown Primary	NA	BRAF_CLASS_1_Other	44.0996028442
+P-0017361-T01-IM6	P-0017361	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	NRAS_Q61	19.0233580896
+P-0017702-T01-IM6	P-0017702	Melanoma of Unknown Primary	Metastasis	Liver	Liver	Unknown	Unknown Primary	NA	NF1	31.9938295144
+P-0017815-T01-IM6	P-0017815	Melanoma of Unknown Primary	Metastasis	Bone	Bone	Unknown	Unknown Primary	NA	NF1	4.32349047492
+P-0018304-T01-IM6	P-0018304	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	NRAS_Q61	5.1881885699
+P-0018422-T01-IM6	P-0018422	Melanoma of Unknown Primary	Metastasis	Brain	Brain	Unknown	Unknown Primary	NA	KIT_PDGFRA	0.864698094984
+P-0018444-T01-IM6	P-0018444	Melanoma of Unknown Primary	Metastasis	In-transit	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	NRAS_Q61	16.4292638047
+P-0018679-T01-IM6	P-0018679	Melanoma of Unknown Primary	Metastasis	Liver	Liver	Unknown	Unknown Primary	NA	NF1	26.8056409445
+P-0019066-T01-IM6	P-0019066	Melanoma of Unknown Primary	Metastasis	Bone	Bone	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	1.72939618997
+P-0019137-T01-IM6	P-0019137	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	RAS_OTHER	2.59409428495
+P-0019569-T01-IM6	P-0019569	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	19.0233580896
+P-0020082-T01-IM6	P-0020082	Melanoma of Unknown Primary	Metastasis	Lung	Lung	Unknown	Unknown Primary	NA	NF1	53.611281889
+P-0020564-T02-IM6	P-0020564	Melanoma of Unknown Primary	Metastasis	Peritoneum	Other Visceral	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	28.5350371345
+P-0020691-T01-IM6	P-0020691	Melanoma of Unknown Primary	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	2.59409428495
+P-0021046-T01-IM6	P-0021046	Melanoma of Unknown Primary	Metastasis	Lung	Lung	Unknown	Unknown Primary	NA	Other_Driver	53.611281889
+P-0021169-T01-IM6	P-0021169	Melanoma of Unknown Primary	Metastasis	Brain	Brain	Unknown	Unknown Primary	NA	NF1	37.1820180843
+P-0021223-T01-IM6	P-0021223	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	Other_Driver	38.9114142743
+P-0021737-T01-IM6	P-0021737	Melanoma of Unknown Primary	Metastasis	Liver	Liver	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	4.32349047492
+P-0021743-T01-IM6	P-0021743	Melanoma of Unknown Primary	Metastasis	Liver	Liver	Unknown	Unknown Primary	NA	Unknown_Driver	51.017187604
+P-0022012-T01-IM6	P-0022012	Melanoma of Unknown Primary	Metastasis	Brain	Brain	Unknown	Unknown Primary	NA	Unknown_Driver	4.32349047492
+P-0022042-T01-IM6	P-0022042	Melanoma of Unknown Primary	Metastasis	In-transit	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	NRAS_Q61	13.8351695197
+P-0022140-T01-IM6	P-0022140	Melanoma of Unknown Primary	Metastasis	In-transit	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	NRAS_Q61	11.2410752348
+P-0022146-T01-IM6	P-0022146	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	11.2410752348
+P-0022392-T01-IM6	P-0022392	Melanoma of Unknown Primary	Metastasis	In-transit	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	Unknown_Driver	0.864698094984
+P-0022680-T01-IM6	P-0022680	Melanoma of Unknown Primary	Metastasis	Lung	Lung	Unknown	Unknown Primary	NA	BRAF_CLASS_1_Other	35.4526218943
+P-0022885-T01-IM6	P-0022885	Melanoma of Unknown Primary	Metastasis	Bone	Bone	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	12.1057733298
+P-0023733-T01-IM6	P-0023733	Melanoma of Unknown Primary	Metastasis	Brain	Brain	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	2.59409428495
+P-0023794-T01-IM6	P-0023794	Melanoma of Unknown Primary	Metastasis	In-transit	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	RAS_OTHER	14.6998676147
+P-0024536-T01-IM6	P-0024536	Melanoma of Unknown Primary	Metastasis	Lymph Node, Non-Regional	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	NF1	19.8880561846
+P-0024628-T01-IM6	P-0024628	Melanoma of Unknown Primary	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	RAS_OTHER	25.9409428495
+P-0024639-T01-IM6	P-0024639	Melanoma of Unknown Primary	Metastasis	Brain	Brain	Unknown	Unknown Primary	NA	Other_Driver	141.810487577
+P-0025093-T01-IM6	P-0025093	Melanoma of Unknown Primary	Metastasis	Chest Wall	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	11.2410752348
+P-0025853-T01-IM6	P-0025853	Melanoma of Unknown Primary	Metastasis	Lung	Lung	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	6.05288666489
+P-0026158-T01-IM6	P-0026158	Melanoma of Unknown Primary	Metastasis	Lymph Node, Non-Regional	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	BRAF_CLASS_2_3	1.72939618997
+P-0026354-T01-IM6	P-0026354	Melanoma of Unknown Primary	Metastasis	Brain	Brain	Unknown	Unknown Primary	NA	NF1	18.1586599947
+P-0026835-T01-IM6	P-0026835	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	NRAS_Q61	31.1291314194
+P-0027154-T01-IM6	P-0027154	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	BRAF_CLASS_1_Other	8.64698094984
+P-0027338-T01-IM6	P-0027338	Melanoma of Unknown Primary	Metastasis	In-transit	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	NF1	50.1524895091
+P-0027603-T01-IM6	P-0027603	Melanoma of Unknown Primary	Metastasis	Brain	Brain	Unknown	Unknown Primary	NA	NRAS_Q61	25.9409428495
+P-0027626-T01-IM6	P-0027626	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	NRAS_Q61	7.78228285485
+P-0028101-T01-IM6	P-0028101	Melanoma of Unknown Primary	Metastasis	Liver	Liver	Unknown	Unknown Primary	NA	NF1	39.7761123692
+P-0028631-T01-IM6	P-0028631	Melanoma of Unknown Primary	Metastasis	Sacral Mass	Bone	Unknown	Unknown Primary	NA	NF1	32.8585276094
+P-0028920-T01-IM6	P-0028920	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	21.6174523746
+P-0028988-T01-IM6	P-0028988	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	NRAS_Q61	19.0233580896
+P-0028993-T01-IM6	P-0028993	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	NRAS_Q61	17.2939618997
+P-0029387-T01-IM6	P-0029387	Melanoma of Unknown Primary	Metastasis	Brain	Brain	Unknown	Unknown Primary	NA	NF1	28.5350371345
+P-0029950-T01-IM6	P-0029950	Melanoma of Unknown Primary	Metastasis	In-transit	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	NRAS_Q61	12.9704714248
+P-0030388-T01-IM6	P-0030388	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	NRAS_Q61	0.864698094984
+P-0030475-T01-IM6	P-0030475	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	Other_Driver	24.2115466595
+P-0030903-T01-IM6	P-0030903	Melanoma of Unknown Primary	Metastasis	Soft Tissue	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	NRAS_Q61	34.5879237993
+P-0032185-T01-IM6	P-0032185	Melanoma of Unknown Primary	Metastasis	Lung	Lung	Unknown	Unknown Primary	NA	NF1	51.881885699
+P-0032984-T01-IM6	P-0032984	Melanoma of Unknown Primary	Metastasis	In-transit	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	NRAS_Q61	19.0233580896
+P-0032996-T01-IM6	P-0032996	Melanoma of Unknown Primary	Metastasis	Brain	Brain	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	2.59409428495
+P-0033151-T01-IM6	P-0033151	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	NRAS_Q61	12.1057733298
+P-0033199-T01-IM6	P-0033199	Melanoma of Unknown Primary	Metastasis	Bone	Bone	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	14.6998676147
+P-0033654-T01-IM6	P-0033654	Melanoma of Unknown Primary	Metastasis	In-transit	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	NF1	50.1524895091
+P-0033950-T01-IM6	P-0033950	Melanoma of Unknown Primary	Metastasis	Small Intestine	Other Visceral	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	8.64698094984
+P-0036159-T01-IM6	P-0036159	Melanoma of Unknown Primary	Metastasis	In-transit	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	11.2410752348
+P-0036260-T01-IM6	P-0036260	Melanoma of Unknown Primary	Metastasis	Lung	Lung	Unknown	Unknown Primary	NA	NRAS_Q61	24.2115466595
+P-0036680-T01-IM6	P-0036680	Melanoma of Unknown Primary	Metastasis	Brain	Brain	Unknown	Unknown Primary	NA	BRAF_CLASS_2_3	16.4292638047
+P-0036862-T01-IM6	P-0036862	Melanoma of Unknown Primary	Metastasis	Spleen	Other Visceral	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	7.78228285485
+P-0038079-T01-IM6	P-0038079	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	BRAF_CLASS_1_V600E	1.72939618997
+P-0038390-T01-IM6	P-0038390	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	Unknown_Driver	0.0
+P-0038676-T01-IM6	P-0038676	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	BRAF_CLASS_1_Other	0.864698094984
+P-0038722-T01-IM6	P-0038722	Melanoma of Unknown Primary	Metastasis	Brain	Brain	Unknown	Unknown Primary	NA	NRAS_Q61	71.7699418836
+P-0038936-T01-IM6	P-0038936	Melanoma of Unknown Primary	Metastasis	Lymph Node, Regional	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	Other_Driver	103.763771398
+P-0038967-T01-IM6	P-0038967	Melanoma of Unknown Primary	Metastasis	In-transit	LR / In-Transit / Regional LN	Unknown	Unknown Primary	NA	NRAS_Q61	6.91758475987
+P-0039287-T01-IM6	P-0039287	Melanoma of Unknown Primary	Metastasis	Soft Tissue	Soft Tissue / Distant LN	Unknown	Unknown Primary	NA	NF1	19.0233580896
+P-0040246-T01-IM6	P-0040246	Melanoma of Unknown Primary	Metastasis	Lung	Lung	Unknown	Unknown Primary	NA	KIT_PDGFRA	38.9114142743
+P-0023510-T01-IM6	P-0023510	Cutaneous Melanoma	Metastasis	In-transit	LR / In-Transit / Regional LN	NA	NA	NA	NF1	46.6936971291
